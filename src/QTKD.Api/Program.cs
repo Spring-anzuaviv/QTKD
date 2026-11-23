@@ -1,0 +1,39 @@
+﻿using Microsoft.EntityFrameworkCore;
+using QTKD.Api.Data;
+using QTKD.Api.Services;
+
+// Nạp file .env (tìm ngược lên các thư mục cha) vào biến môi trường trước khi đọc configuration
+DotNetEnv.Env.TraversePath().Load();
+
+var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddControllers();
+builder.Services.AddOpenApi();
+builder.Services.AddProblemDetails();
+
+// Connection string đọc từ configuration (appsettings / user-secrets / biến môi trường).
+// Mật khẩu KHÔNG nằm trong appsettings.json -> không đưa lên Git.
+string connectionString = builder.Configuration.GetConnectionString("QtkdDb")
+    ?? throw new InvalidOperationException("Connection string 'QtkdDb' not found.");
+
+builder.Services.AddDbContext<QtkdDbContext>(options => options.UseNpgsql(connectionString));
+
+builder.Services.AddScoped<ICustomerService, CustomerService>();
+builder.Services.AddScoped<IContractService, ContractService>();
+
+var app = builder.Build();
+
+if (app.Environment.IsDevelopment())
+{
+    app.MapOpenApi();
+    app.UseSwaggerUI(options => options.SwaggerEndpoint("/openapi/v1.json", "QTKD API v1"));
+}
+
+app.UseHttpsRedirection();
+app.MapControllers();
+
+app.Run();
+
+// Cho phép WebApplicationFactory<Program> ở tuần 07
+public partial class Program;
+

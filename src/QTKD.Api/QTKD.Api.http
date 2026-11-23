@@ -1,0 +1,13 @@
+﻿@QTKD.Api_HostAddress = http://localhost:5113
+
+### Tuần 05 - Danh sách khách hàng (kỳ vọng 200, 2 customer mẫu)
+GET {{QTKD.Api_HostAddress}}/api/customers
+Accept: application/json
+
+### Tuần 05 - Chi tiết hợp đồng HD-2026-018 (kỳ vọng 200, status = Draft)
+GET {{QTKD.Api_HostAddress}}/api/contracts/1
+Accept: application/json
+
+### Tuần 05 - Hợp đồng không tồn tại (kỳ vọng 404 ProblemDetails)
+GET {{QTKD.Api_HostAddress}}/api/contracts/999
+Accept: application/json
