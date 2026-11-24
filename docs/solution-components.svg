@@ -1,0 +1,101 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#334155"/></marker>
+</defs>
+<rect width="1280" height="820" fill="#ffffff"/>
+<text x="640" y="40" text-anchor="middle" font-size="26" font-weight="700" fill="#0f172a">Các thành phần chính của solution QTKD (Tuần 05)</text>
+<text x="640" y="66" text-anchor="middle" font-size="14" fill="#64748b">ASP.NET Core Web API (.NET 10) · EF Core · PostgreSQL (Supabase)</text>
+
+<!-- client -->
+<rect x="40" y="130" width="170" height="90" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="125" y="165" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">Client</text>
+<text x="125" y="188" text-anchor="middle" font-size="13" fill="#475569">Swagger / Postman</text>
+<text x="125" y="206" text-anchor="middle" font-size="13" fill="#475569">QTKD.Api.http</text>
+
+<!-- solution frame -->
+<rect x="250" y="95" width="780" height="690" rx="14" fill="#f8fafc" stroke="#1e40af" stroke-width="2.5" stroke-dasharray="8 5"/>
+<text x="270" y="122" font-size="15" font-weight="700" fill="#1e40af">QTKD.slnx  ›  src/QTKD.Api</text>
+
+<!-- Program -->
+<rect x="275" y="140" width="730" height="62" rx="8" fill="#e0e7ff" stroke="#4338ca" stroke-width="1.5"/>
+<text x="295" y="165" font-size="15" font-weight="700" fill="#312e81">Program.cs</text>
+<text x="295" y="187" font-size="13" fill="#3730a3">Nạp .env · đăng ký DI (DbContext, Services) · OpenAPI/Swagger · MapControllers</text>
+
+<!-- Controllers -->
+<rect x="275" y="230" width="730" height="115" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="295" y="255" font-size="15" font-weight="700" fill="#1e3a8a">Controllers  (tầng API)</text>
+<rect x="295" y="270" width="330" height="58" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="460" y="294" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">CustomersController</text>
+<text x="460" y="314" text-anchor="middle" font-size="13" fill="#475569">GET /api/customers</text>
+<rect x="650" y="270" width="335" height="58" rx="6" fill="#fff" stroke="#2563eb"/>
+<text x="817" y="294" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">ContractsController</text>
+<text x="817" y="314" text-anchor="middle" font-size="13" fill="#475569">GET /api/contracts/{id}</text>
+
+<!-- Services -->
+<rect x="275" y="375" width="730" height="115" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="295" y="400" font-size="15" font-weight="700" fill="#14532d">Services  (tầng nghiệp vụ)</text>
+<rect x="295" y="415" width="330" height="58" rx="6" fill="#fff" stroke="#16a34a"/>
+<text x="460" y="439" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">ICustomerService / CustomerService</text>
+<text x="460" y="459" text-anchor="middle" font-size="13" fill="#475569">GetAllAsync()</text>
+<rect x="650" y="415" width="335" height="58" rx="6" fill="#fff" stroke="#16a34a"/>
+<text x="817" y="439" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">IContractService / ContractService</text>
+<text x="817" y="459" text-anchor="middle" font-size="13" fill="#475569">GetByIdAsync(id)</text>
+
+<!-- Data -->
+<rect x="275" y="520" width="730" height="115" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="295" y="545" font-size="15" font-weight="700" fill="#78350f">Data  (tầng truy cập dữ liệu)</text>
+<rect x="295" y="560" width="330" height="58" rx="6" fill="#fff" stroke="#d97706"/>
+<text x="460" y="584" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">QtkdDbContext</text>
+<text x="460" y="604" text-anchor="middle" font-size="13" fill="#475569">DbSet · quan hệ · dữ liệu mẫu (HasData)</text>
+<rect x="650" y="560" width="335" height="58" rx="6" fill="#fff" stroke="#d97706"/>
+<text x="817" y="584" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">Migrations</text>
+<text x="817" y="604" text-anchor="middle" font-size="13" fill="#475569">InitialCreate</text>
+
+<!-- Entities + DTOs -->
+<rect x="275" y="660" width="445" height="105" rx="8" fill="#fce7f3" stroke="#db2777" stroke-width="1.5"/>
+<text x="295" y="685" font-size="15" font-weight="700" fill="#831843">Entities</text>
+<text x="295" y="708" font-size="13" fill="#0f172a">Customer · Contract · PriceList · PriceItem</text>
+<text x="295" y="730" font-size="13" fill="#475569">enum CustomerStatus, ContractStatus</text>
+<text x="295" y="750" font-size="13" fill="#475569">Customer 1─N Contract · PriceList 1─N PriceItem</text>
+<rect x="740" y="660" width="265" height="105" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="760" y="685" font-size="15" font-weight="700" fill="#4c1d95">DTOs</text>
+<text x="760" y="708" font-size="13" fill="#0f172a">CustomerResponse</text>
+<text x="760" y="730" font-size="13" fill="#0f172a">ContractResponse</text>
+
+<!-- Database -->
+<g>
+<path d="M1085,420 v200 a90,22 0 0 0 180,0 v-200" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<ellipse cx="1175" cy="420" rx="90" ry="22" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+<text x="1175" y="478" text-anchor="middle" font-size="16" font-weight="700" fill="#0c4a6e">PostgreSQL</text>
+<text x="1175" y="500" text-anchor="middle" font-size="13" fill="#0369a1">Supabase</text>
+<text x="1175" y="530" text-anchor="middle" font-size="12" fill="#334155">customers</text>
+<text x="1175" y="548" text-anchor="middle" font-size="12" fill="#334155">contracts</text>
+<text x="1175" y="566" text-anchor="middle" font-size="12" fill="#334155">price_lists</text>
+<text x="1175" y="584" text-anchor="middle" font-size="12" fill="#334155">price_items</text>
+</g>
+
+<!-- config -->
+<rect x="1060" y="130" width="190" height="90" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="1155" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#7c2d12">Cấu hình</text>
+<text x="1155" y="182" text-anchor="middle" font-size="13" fill="#475569">.env (không commit)</text>
+<text x="1155" y="200" text-anchor="middle" font-size="13" fill="#475569">appsettings.json</text>
+
+<!-- other folders -->
+<rect x="40" y="620" width="170" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<text x="125" y="646" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">tests/</text>
+<text x="125" y="665" text-anchor="middle" font-size="12" fill="#64748b">xUnit (tuần 07)</text>
+<rect x="40" y="700" width="170" height="60" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<text x="125" y="726" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">docs/ · README.md</text>
+<text x="125" y="745" text-anchor="middle" font-size="12" fill="#64748b">thiết kế, API, minh chứng</text>
+
+<!-- arrows -->
+<line x1="210" y1="175" x2="272" y2="175" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="241" y="166" text-anchor="middle" font-size="11" fill="#475569">HTTP</text>
+<line x1="640" y1="202" x2="640" y2="227" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="640" y1="345" x2="640" y2="372" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="640" y1="490" x2="640" y2="517" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="1005" y1="578" x2="1083" y2="578" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="1044" y="568" text-anchor="middle" font-size="11" fill="#475569">Npgsql</text>
+<line x1="1060" y1="190" x2="1007" y2="178" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="660" y="220" font-size="11" fill="#475569">dùng</text>
+</svg>
