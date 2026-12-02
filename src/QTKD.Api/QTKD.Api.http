@@ -11,3 +11,85 @@ Accept: application/json
 ### Tuần 05 - Hợp đồng không tồn tại (kỳ vọng 404 ProblemDetails)
 GET {{QTKD.Api_HostAddress}}/api/contracts/999
 Accept: application/json
+
+### ===== Tuần 06 - Demo US03 (header X-User-Id = người tạo, Idempotency-Key = chống gửi lặp) =====
+
+### 1. Tạo Customer
+POST {{QTKD.Api_HostAddress}}/api/customers
+Content-Type: application/json
+
+{ "name": "Công ty Demo", "phone": "0912345678", "email": "demo@example.com" }
+
+### 2. Tạo Contract Draft (thiếu name/region/serviceCode)
+POST {{QTKD.Api_HostAddress}}/api/contracts
+Content-Type: application/json
+X-User-Id: sales01
+
+{ "contractNo": "HD-2026-100", "customerId": 1, "startDate": "2026-01-01", "endDate": "2026-12-31" }
+
+### 3. Submit khi thiếu dữ liệu -> 400 + danh sách lỗi (hợp đồng seed Id=1 cũng thiếu)
+POST {{QTKD.Api_HostAddress}}/api/contracts/1/submit
+Content-Type: application/json
+X-User-Id: sales01
+Idempotency-Key: demo-key-1
+
+{ "confirmed": true, "comment": "Gửi duyệt HD-2026-018" }
+
+### 4. Bổ sung dữ liệu (CTR-01: đang Draft nên sửa được)
+PUT {{QTKD.Api_HostAddress}}/api/contracts/1
+Content-Type: application/json
+
+{ "customerId": 1, "startDate": "2026-01-01", "endDate": "2026-12-31", "name": "HĐ hosting Minh Phát", "region": "Miền Nam", "serviceCode": "SVC-HOSTING" }
+
+### 5. Submit lại -> 200, status PendingApproval
+POST {{QTKD.Api_HostAddress}}/api/contracts/1/submit
+Content-Type: application/json
+X-User-Id: sales01
+Idempotency-Key: demo-key-2
+
+{ "confirmed": true, "comment": "Gửi duyệt HD-2026-018" }
+
+### 6. Gửi lặp cùng Idempotency-Key -> 200, alreadySubmitted=true, KHÔNG tạo thêm approval
+POST {{QTKD.Api_HostAddress}}/api/contracts/1/submit
+Content-Type: application/json
+X-User-Id: sales01
+Idempotency-Key: demo-key-2
+
+{ "confirmed": true, "comment": "Gửi duyệt HD-2026-018" }
+
+### 7. Gửi lại bằng key khác khi đã PendingApproval -> 409 CONTRACT_INVALID_STATE
+POST {{QTKD.Api_HostAddress}}/api/contracts/1/submit
+Content-Type: application/json
+X-User-Id: sales01
+Idempotency-Key: demo-key-3
+
+{ "confirmed": true, "comment": "x" }
+
+### 8. Sửa hợp đồng PendingApproval -> 409 CONTRACT_NOT_EDITABLE (CTR-01)
+PUT {{QTKD.Api_HostAddress}}/api/contracts/1
+Content-Type: application/json
+
+{ "customerId": 1, "startDate": "2026-01-01", "endDate": "2026-12-31", "name": "đổi tên" }
+
+### 9. Người khác gửi -> 403 NOT_CONTRACT_OWNER
+POST {{QTKD.Api_HostAddress}}/api/contracts/1/submit
+Content-Type: application/json
+X-User-Id: sales02
+Idempotency-Key: demo-key-4
+
+{ "confirmed": true, "comment": "x" }
+
+### Pricing
+POST {{QTKD.Api_HostAddress}}/api/price-lists
+Content-Type: application/json
+
+{ "name": "Bảng giá 2027", "effectiveDate": "2027-01-01" }
+
+###
+POST {{QTKD.Api_HostAddress}}/api/price-lists/1/items
+Content-Type: application/json
+
+{ "serviceCode": "SVC-BACKUP", "unitPrice": 250000 }
+
+###
+GET {{QTKD.Api_HostAddress}}/api/price-lists/1/items
