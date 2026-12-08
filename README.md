@@ -1,4 +1,4 @@
-# QTKD – Hệ thống Quản trị Kinh doanh (Phase 2, Tuần 05)
+# QTKD – Hệ thống Quản trị Kinh doanh (Phase 2, Tuần 05–07)
 
 Web API quản lý Customer, Contract, PriceList/PriceItem: ASP.NET Core (.NET 10) + EF Core + PostgreSQL (Supabase).
 Tuần 05 chuẩn bị nền tảng: entity, database, dữ liệu mẫu và 2 endpoint đọc dữ liệu. Tuần 06–07 tiếp tục trên cùng repository này.
@@ -16,6 +16,7 @@ QTKD/
 ## Yêu cầu
 
 - .NET SDK 10, Git
+- Docker Desktop (chỉ để chạy integration test, mục 6)
 - Một project **Supabase** (PostgreSQL trên cloud) — không cần cài PostgreSQL trên máy.
 
 ## 1. Cấu hình database (Supabase)
@@ -125,3 +126,17 @@ dotnet ef database update --project src/QTKD.Api
 ```
 
 Danh sách API, request/response mẫu, bảng đối chiếu CTR-01..03 và các giả định: `docs/Week06-API-and-traceability.md`. Request demo: `src/QTKD.Api/QTKD.Api.http`.
+
+## 6. Tuần 07 – Kiểm thử
+
+Mở Docker Desktop rồi chạy ở thư mục gốc:
+
+```powershell
+dotnet test
+```
+
+Test dùng PostgreSQL tạm trong Docker, không đụng database Supabase. Không có Docker: đặt biến `QTKD_TEST_DB` là chuỗi kết nối tới một PostgreSQL **dành riêng cho test** có quyền tạo database (chưa thử với Supabase).
+
+Demo cuối: clone → cấu hình `.env` (mục 1) → migration (mục 2) → chạy API (mục 3) → `dotnet test`.
+
+Kết quả TC01–TC08, lỗi đã sửa và lỗi còn tồn tại: `docs/Week07-test-report.md`.

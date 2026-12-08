@@ -2,8 +2,9 @@ using Microsoft.EntityFrameworkCore;
 using QTKD.Api.Data;
 using QTKD.Api.Services;
 
-// Nạp file .env (tìm ngược lên các thư mục cha) vào biến môi trường trước khi đọc configuration
-DotNetEnv.Env.TraversePath().Load();
+// Nạp file .env (tìm ngược lên các thư mục cha) vào biến môi trường trước khi đọc configuration.
+// NoClobber: biến môi trường đã đặt sẵn (CI, server, test) được ưu tiên hơn file .env.
+DotNetEnv.Env.NoClobber().TraversePath().Load();
 
 var builder = WebApplication.CreateBuilder(args);
 
