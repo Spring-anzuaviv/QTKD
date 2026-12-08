@@ -1,0 +1,16 @@
+1 tao customer: HTTP 201 status=Active code=None errors=[] replay=None
+2 tao draft: HTTP 201 status=Draft code=None errors=[] replay=None
+3 gui thieu du lieu: HTTP 400 status=400 code=SUBMIT_CONDITIONS_NOT_MET errors=['name', 'region', 'serviceCode'] replay=None
+4 bo sung: HTTP 200 status=Draft code=None errors=[] replay=None
+5 gui lai: HTTP 200 status=PendingApproval code=None errors=[] replay=False
+6 lap cung key: HTTP 200 status=PendingApproval code=None errors=[] replay=True
+7 key khac: HTTP 409 status=409 code=CONTRACT_INVALID_STATE errors=[] replay=None
+8 sua khi Pending: HTTP 409 status=409 code=CONTRACT_NOT_EDITABLE errors=[] replay=None
+9 nguoi khac: HTTP 403 status=403 code=NOT_CONTRACT_OWNER errors=[] replay=None
+10 doc lai: HTTP 200 status=PendingApproval code=None errors=[] replay=None
+ ContractNo  |     Status      | approvals 
+-------------+-----------------+-----------
+ HD-2026-018 | Draft           |         0
+ HD-2026-100 | PendingApproval |         1
+(2 rows)
+

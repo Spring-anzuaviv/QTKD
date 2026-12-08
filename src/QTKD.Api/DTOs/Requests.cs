@@ -1,4 +1,5 @@
 using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
 
 namespace QTKD.Api.DTOs;
 
@@ -13,6 +14,7 @@ public record UpdateCustomerRequest(
     [MaxLength(200), EmailAddress] string? Email);
 
 /// <summary>Lúc tạo (Draft) chỉ bắt buộc số hợp đồng, khách hàng và ngày; các trường còn lại bổ sung sau, chặn ở bước gửi duyệt.</summary>
+[JsonUnmappedMemberHandling(JsonUnmappedMemberHandling.Disallow)]
 public record CreateContractRequest(
     [Required, MaxLength(50)] string ContractNo,
     int CustomerId,
@@ -22,7 +24,8 @@ public record CreateContractRequest(
     [MaxLength(100)] string? Region,
     [MaxLength(50)] string? ServiceCode);
 
-/// <summary>Cập nhật không đổi được Status/ContractNo/CreatedBy; Status chỉ đổi qua các hành động nghiệp vụ (submit...).</summary>
+/// <summary>Cập nhật không đổi được Status/ContractNo/CreatedBy; Status chỉ đổi qua các hành động nghiệp vụ (submit...). Gửi trường lạ (vd "status") bị từ chối 400 (CTR-03).</summary>
+[JsonUnmappedMemberHandling(JsonUnmappedMemberHandling.Disallow)]
 public record UpdateContractRequest(
     int CustomerId,
     DateOnly StartDate,

@@ -1,0 +1,1729 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="0df9d4ae-fd8f-4ccc-843e-ca714fdc55e8" name="VIVOBOOK@SPRING 2026-12-08 11:24:10" runUser="SPRING\VIVOBOOK" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-08T11:24:10.7910240+07:00" queuing="2026-12-08T11:24:10.7910249+07:00" start="2026-12-08T11:24:07.1814936+07:00" finish="2026-12-08T11:24:31.5927778+07:00" />
+  <TestSettings name="default" id="dcb67119-fb63-43d7-abdb-12f962faded1">
+    <Deployment runDeploymentRoot="VIVOBOOK_SPRING_2026-12-08_11_24_10" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="720b03fe-ffea-4607-856c-ed47189757f3" testId="c0938a6d-93e8-4a37-a900-8c063761d4c6" testName="QTKD.Tests.Integration.AcceptanceTests.TC07_SetApprovedThroughUpdate_IsRejected" computerName="SPRING" duration="00:00:00.0754905" startTime="2026-12-08T11:24:29.4616056+07:00" endTime="2026-12-08T11:24:29.5343833+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="720b03fe-ffea-4607-856c-ed47189757f3" />
+    <UnitTestResult executionId="6fd6434f-b73c-41e4-8fab-2add2a4be37f" testId="01327f78-9610-dd53-10b1-5b0ce5d8d726" testName="QTKD.Tests.Integration.AcceptanceTests.TC08_ResubmitSameKey_ReturnsFirstResult" computerName="SPRING" duration="00:00:00.1062041" startTime="2026-12-08T11:24:29.8935710+07:00" endTime="2026-12-08T11:24:30.0003883+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6fd6434f-b73c-41e4-8fab-2add2a4be37f" />
+    <UnitTestResult executionId="5f39ca2d-ee83-437b-bb54-a117c69dd79b" testId="046f5643-6f75-33af-28e8-beea3259e0fa" testName="QTKD.Tests.Integration.AcceptanceTests.TC04_EditPendingApprovalContract_IsRejectedAndUnchanged" computerName="SPRING" duration="00:00:00.0968787" startTime="2026-12-08T11:24:29.6044754+07:00" endTime="2026-12-08T11:24:29.7029259+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5f39ca2d-ee83-437b-bb54-a117c69dd79b" />
+    <UnitTestResult executionId="f3ad6453-ae2d-416c-957d-d93933dbb56e" testId="758d61f6-0bc0-c65d-8f22-04227b3fbf57" testName="QTKD.Tests.Integration.AcceptanceTests.TC02_CreateCustomerWithoutName_IsRejected(name: null)" computerName="SPRING" duration="00:00:00.0128726" startTime="2026-12-08T11:24:29.5778789+07:00" endTime="2026-12-08T11:24:29.5909611+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f3ad6453-ae2d-416c-957d-d93933dbb56e" />
+    <UnitTestResult executionId="79b80bda-1345-4a6c-88c6-aa514f1321b9" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;startDate&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_5(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0002640" startTime="2026-12-08T11:24:10.7192628+07:00" endTime="2026-12-08T11:24:10.7196994+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="79b80bda-1345-4a6c-88c6-aa514f1321b9" />
+    <UnitTestResult executionId="39d1f19e-cb34-443a-aea2-f0462385c920" testId="48b9001b-6e5c-37df-82e2-1122023fe5c7" testName="QTKD.Tests.Integration.AcceptanceTests.Submit_ByAnotherUser_IsForbidden" computerName="SPRING" duration="00:00:00.0508305" startTime="2026-12-08T11:24:30.5973794+07:00" endTime="2026-12-08T11:24:30.6487161+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="39d1f19e-cb34-443a-aea2-f0462385c920" />
+    <UnitTestResult executionId="96d34ff3-d150-4396-8ab4-6c04db3ade59" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;name&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_0(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0144180" startTime="2026-12-08T11:24:10.7174842+07:00" endTime="2026-12-08T11:24:10.7176137+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="96d34ff3-d150-4396-8ab4-6c04db3ade59" />
+    <UnitTestResult executionId="661f29f4-729d-4765-8912-be6877a7ce4e" testId="6a6b7dd2-bda1-1f27-0e70-d98690134d22" testName="QTKD.Tests.Integration.RegressionTests.Update_WhileContractIsBeingSubmitted_IsRejected" computerName="SPRING" duration="00:00:03.3129836" startTime="2026-12-08T11:24:24.7829981+07:00" endTime="2026-12-08T11:24:28.1092469+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="661f29f4-729d-4765-8912-be6877a7ce4e" />
+    <UnitTestResult executionId="4706dc61-264c-428b-8593-c3b2a06fa3fe" testId="1726209e-4975-a6c8-a68b-b86a61eb53a3" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_DraftOrRevisionRequested_CanEdit(status: RevisionRequested)" computerName="SPRING" duration="00:00:00.0005629" startTime="2026-12-08T11:24:10.7515051+07:00" endTime="2026-12-08T11:24:10.7517708+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4706dc61-264c-428b-8593-c3b2a06fa3fe" />
+    <UnitTestResult executionId="52c31b63-7408-4038-bebb-77d18ccb3221" testId="ff833b9c-f530-e3f5-6891-e584b857a372" testName="QTKD.Tests.Integration.AcceptanceTests.TC01_CreateValidCustomer_IsSavedAndReadable" computerName="SPRING" duration="00:00:00.1242152" startTime="2026-12-08T11:24:29.7034762+07:00" endTime="2026-12-08T11:24:29.8283569+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="52c31b63-7408-4038-bebb-77d18ccb3221" />
+    <UnitTestResult executionId="686c4f86-45d3-47fa-8994-a2f825763442" testId="dfd11b59-adaa-d008-f502-300ff5b5be4a" testName="QTKD.Tests.Integration.RegressionTests.Submit_IdempotencyKeyTooLong_Returns400" computerName="SPRING" duration="00:00:00.1997539" startTime="2026-12-08T11:24:28.5698342+07:00" endTime="2026-12-08T11:24:28.7723057+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="686c4f86-45d3-47fa-8994-a2f825763442" />
+    <UnitTestResult executionId="e3ce477b-5f68-4bc8-a236-1b9ab49bed5b" testId="3f1597e6-ad87-eb93-fb54-4b6eb2423a21" testName="QTKD.Tests.Integration.AcceptanceTests.TC05_SubmitIncompleteContract_IsRejectedAndStaysDraft" computerName="SPRING" duration="00:00:00.1184156" startTime="2026-12-08T11:24:30.4753348+07:00" endTime="2026-12-08T11:24:30.5963048+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e3ce477b-5f68-4bc8-a236-1b9ab49bed5b" />
+    <UnitTestResult executionId="1e31439a-2f71-4b0f-9868-6ea0f3ef7187" testId="88a0f095-ea78-4456-7c69-ee12d71356d7" testName="QTKD.Tests.Integration.RegressionTests.DotEnvFile_DoesNotOverrideEnvironmentVariable" computerName="SPRING" duration="00:00:00.4530595" startTime="2026-12-08T11:24:28.1168344+07:00" endTime="2026-12-08T11:24:28.5689568+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1e31439a-2f71-4b0f-9868-6ea0f3ef7187" />
+    <UnitTestResult executionId="449154bb-3b5c-42a7-b2cc-7a53f3326fad" testId="29fedb04-e951-c0c6-ce07-11d7a4195d2f" testName="QTKD.Tests.Integration.AcceptanceTests.TC02_CreateCustomerWithoutName_IsRejected(name: &quot;&quot;)" computerName="SPRING" duration="00:00:00.0112980" startTime="2026-12-08T11:24:29.5913826+07:00" endTime="2026-12-08T11:24:29.6040365+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="449154bb-3b5c-42a7-b2cc-7a53f3326fad" />
+    <UnitTestResult executionId="2c9e9aff-5ced-4a64-81a5-4d1a879ec408" testId="80bbf68d-2ee4-2f94-f808-6ab4594b8eae" testName="QTKD.Tests.Integration.AcceptanceTests.TC08_ConcurrentSubmits_CreateOnlyOneApproval" computerName="SPRING" duration="00:00:00.3158406" startTime="2026-12-08T11:24:29.1389692+07:00" endTime="2026-12-08T11:24:29.4581120+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2c9e9aff-5ced-4a64-81a5-4d1a879ec408" />
+    <UnitTestResult executionId="247974c7-7992-4eb1-b0c5-61df77adc313" testId="f0f15c5d-4ee9-e58d-6e8b-ed00f5b8c6d7" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_DraftOrRevisionRequested_CanEdit(status: Draft)" computerName="SPRING" duration="00:00:00.0007399" startTime="2026-12-08T11:24:10.7521765+07:00" endTime="2026-12-08T11:24:10.7523336+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="247974c7-7992-4eb1-b0c5-61df77adc313" />
+    <UnitTestResult executionId="d57d34f1-4547-447c-9cfe-3962f5da4f3a" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;serviceCode&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_2(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0002998" startTime="2026-12-08T11:24:10.7181673+07:00" endTime="2026-12-08T11:24:10.7182780+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d57d34f1-4547-447c-9cfe-3962f5da4f3a" />
+    <UnitTestResult executionId="77e63976-6eee-4afb-b6e2-8d0d7b1e078a" testId="8ecaf195-361e-b2b5-271b-d435f2995083" testName="QTKD.Tests.Integration.RegressionTests.CreateContract_UserIdTooLong_Returns400" computerName="SPRING" duration="00:00:00.0492654" startTime="2026-12-08T11:24:28.7728688+07:00" endTime="2026-12-08T11:24:28.8229808+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="77e63976-6eee-4afb-b6e2-8d0d7b1e078a" />
+    <UnitTestResult executionId="23251afb-0652-4f03-8f8c-3976188d0e3f" testId="e8fa0568-f7cd-a422-9bcc-2adf667f7554" testName="QTKD.Tests.Integration.RegressionTests.Submit_WhileContractIsBeingEdited_IsRejected" computerName="SPRING" duration="00:00:00.1350638" startTime="2026-12-08T11:24:28.9990028+07:00" endTime="2026-12-08T11:24:29.1349862+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="23251afb-0652-4f03-8f8c-3976188d0e3f" />
+    <UnitTestResult executionId="d41b909b-23c2-49b7-b7e3-b1d908f9908a" testId="eb48e8b7-28d2-ad1d-5ea4-16a4f119ea89" testName="QTKD.Tests.Integration.RegressionTests.AddPriceItem_UnitPriceNotStorable_Returns400(price: &quot;10.005&quot;)" computerName="SPRING" duration="00:00:00.0202096" startTime="2026-12-08T11:24:28.9770796+07:00" endTime="2026-12-08T11:24:28.9983253+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d41b909b-23c2-49b7-b7e3-b1d908f9908a" />
+    <UnitTestResult executionId="5aa4a3c1-b000-47cc-a5ab-c4019bb1f78d" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;customerEmail&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_9(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0002237" startTime="2026-12-08T11:24:10.7483184+07:00" endTime="2026-12-08T11:24:10.7484598+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5aa4a3c1-b000-47cc-a5ab-c4019bb1f78d" />
+    <UnitTestResult executionId="393fdb85-5f93-4036-8a04-fb80c7e113ab" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;customerId&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_6(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0002379" startTime="2026-12-08T11:24:10.7203400+07:00" endTime="2026-12-08T11:24:10.7205925+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="393fdb85-5f93-4036-8a04-fb80c7e113ab" />
+    <UnitTestResult executionId="734b58ad-73d3-463c-b041-a682d75cd959" testId="afc4313b-a9cc-4310-f614-2bca91372ae0" testName="QTKD.Tests.Integration.RegressionTests.AddPriceItem_UnitPriceNotStorable_Returns400(price: &quot;0.001&quot;)" computerName="SPRING" duration="00:00:00.0916038" startTime="2026-12-08T11:24:28.8651755+07:00" endTime="2026-12-08T11:24:28.9575044+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="734b58ad-73d3-463c-b041-a682d75cd959" />
+    <UnitTestResult executionId="dcc60e65-f82b-4e58-98f4-0740dfcd1b44" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;startDate&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_3(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0002819" startTime="2026-12-08T11:24:10.7184019+07:00" endTime="2026-12-08T11:24:10.7185277+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dcc60e65-f82b-4e58-98f4-0740dfcd1b44" />
+    <UnitTestResult executionId="82707f35-cf44-4c0f-9fc0-fdd184d601fc" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;region&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_1(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0011084" startTime="2026-12-08T11:24:10.7178340+07:00" endTime="2026-12-08T11:24:10.7179909+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="82707f35-cf44-4c0f-9fc0-fdd184d601fc" />
+    <UnitTestResult executionId="63943d1a-0b18-4588-9c27-af10d66e963d" testId="eaf232d1-464b-cf81-2f45-0800c19a9ba4" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_OtherStatuses_CannotEdit(status: PendingApproval)" computerName="SPRING" duration="00:00:00.0006625" startTime="2026-12-08T11:24:10.7109630+07:00" endTime="2026-12-08T11:24:10.7111781+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="63943d1a-0b18-4588-9c27-af10d66e963d" />
+    <UnitTestResult executionId="27df89da-6e12-4a51-9b90-b80c41cd23b6" testId="7f05ae00-c3fd-cb67-0264-34d3ccf2661b" testName="QTKD.Tests.Unit.ContractRulesTests.CTR01_OtherStatuses_CannotEdit(status: Approved)" computerName="SPRING" duration="00:00:00.0138544" startTime="2026-12-08T11:24:10.6728173+07:00" endTime="2026-12-08T11:24:10.6800027+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="27df89da-6e12-4a51-9b90-b80c41cd23b6" />
+    <UnitTestResult executionId="5cfae434-699f-4c60-bc2b-679cb587477b" testId="b802306c-9d3b-3e7a-d636-71301946ce9b" testName="QTKD.Tests.Integration.AcceptanceTests.TC03_EditDraftContract_Succeeds" computerName="SPRING" duration="00:00:00.0622997" startTime="2026-12-08T11:24:29.8289300+07:00" endTime="2026-12-08T11:24:29.8931267+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5cfae434-699f-4c60-bc2b-679cb587477b" />
+    <UnitTestResult executionId="552b25a4-d4e2-4332-b22e-2dc4a21d8f82" testId="42c0039d-aa63-72ea-f331-053ec65e3290" testName="QTKD.Tests.Integration.AcceptanceTests.TC02_CreateCustomerWithoutName_IsRejected(name: &quot;   &quot;)" computerName="SPRING" duration="00:00:00.0413832" startTime="2026-12-08T11:24:29.5348924+07:00" endTime="2026-12-08T11:24:29.5770888+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="552b25a4-d4e2-4332-b22e-2dc4a21d8f82" />
+    <UnitTestResult executionId="0ec87379-da36-4e4c-b9b1-6ba51ce7a0a7" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;startDate&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_4(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0002737" startTime="2026-12-08T11:24:10.7187384+07:00" endTime="2026-12-08T11:24:10.7189892+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0ec87379-da36-4e4c-b9b1-6ba51ce7a0a7" />
+    <UnitTestResult executionId="189fcadf-b487-42a4-9fc1-0eb002d87678" testId="2d34aaf8-1663-1f46-1329-bb4d4aa5300b" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_CompleteContract_HasNoErrors" computerName="SPRING" duration="00:00:00.0045943" startTime="2026-12-08T11:24:10.7488598+07:00" endTime="2026-12-08T11:24:10.7489900+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="189fcadf-b487-42a4-9fc1-0eb002d87678" />
+    <UnitTestResult executionId="123832af-0a9b-43b1-905f-885e1ee9f92e" testId="fb1afaeb-41b9-4ab7-8c14-6a3a3fc1a1a7" testName="QTKD.Tests.Integration.AcceptanceTests.TC08_ResubmitDifferentKey_IsRejected" computerName="SPRING" duration="00:00:00.0903219" startTime="2026-12-08T11:24:30.0009949+07:00" endTime="2026-12-08T11:24:30.0919973+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="123832af-0a9b-43b1-905f-885e1ee9f92e" />
+    <UnitTestResult executionId="f6aa9e2c-a91e-48b8-a2fa-127a71e6a77f" testId="a34b4462-4299-3397-4ea6-895ca8769877" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_CustomerNotFound_ReportsCustomerId" computerName="SPRING" duration="00:00:00.0003941" startTime="2026-12-08T11:24:10.7533923+07:00" endTime="2026-12-08T11:24:10.7537629+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f6aa9e2c-a91e-48b8-a2fa-127a71e6a77f" />
+    <UnitTestResult executionId="d69ef292-f6b0-4e09-9da4-967752a71024" testId="d087624f-a943-8d57-1e5c-abb205e1cda0" testName="QTKD.Tests.Integration.AcceptanceTests.TC06_SubmitValidContract_BecomesPendingApproval" computerName="SPRING" duration="00:00:00.3814438" startTime="2026-12-08T11:24:30.0961179+07:00" endTime="2026-12-08T11:24:30.4747660+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d69ef292-f6b0-4e09-9da4-967752a71024" />
+    <UnitTestResult executionId="668a2681-b3ad-4d61-9bfc-15cfe269be7b" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;customerName&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_7(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0002272" startTime="2026-12-08T11:24:10.7471981+07:00" endTime="2026-12-08T11:24:10.7475774+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="668a2681-b3ad-4d61-9bfc-15cfe269be7b" />
+    <UnitTestResult executionId="374cff20-eb40-468f-a276-085fb4e26e68" testId="38dfb04a-cb3b-04fa-8f79-da5b74696ae5" testName="QTKD.Tests.Unit.ContractRulesTests.CTR03_DraftToPendingApproval_IsAllowed" computerName="SPRING" duration="00:00:00.0005875" startTime="2026-12-08T11:24:10.7527871+07:00" endTime="2026-12-08T11:24:10.7529639+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="374cff20-eb40-468f-a276-085fb4e26e68" />
+    <UnitTestResult executionId="d8f3534a-6080-4503-b699-b89464376715" testId="e5469019-4552-c457-389a-aa219768e7f6" testName="QTKD.Tests.Integration.RegressionTests.AddPriceItem_UnitPriceNotStorable_Returns400(price: &quot;10000000000000000&quot;)" computerName="SPRING" duration="00:00:00.0181104" startTime="2026-12-08T11:24:28.9580352+07:00" endTime="2026-12-08T11:24:28.9767514+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d8f3534a-6080-4503-b699-b89464376715" />
+    <UnitTestResult executionId="af2cfa16-1281-4fd7-8c00-dbdf5ef78289" testId="728e8abf-3237-6160-e093-e4e5fe07d56d" testName="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField(field: &quot;customerPhone&quot;, breakIt: Action`2 { Method = Void &lt;get_MissingConditions&gt;b__6_8(QTKD.Api.Entities.Contract, QTKD.Api.Entities.Customer), Target = &lt;&gt;c { } })" computerName="SPRING" duration="00:00:00.0002125" startTime="2026-12-08T11:24:10.7478711+07:00" endTime="2026-12-08T11:24:10.7480891+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="af2cfa16-1281-4fd7-8c00-dbdf5ef78289" />
+    <UnitTestResult executionId="b4fc407a-4d8b-4d51-bfb9-0df044302b52" testId="a3b8bc92-9f00-4493-3efc-3796000c4b5b" testName="QTKD.Tests.Integration.RegressionTests.CreateContract_WithStatusField_IsRejected" computerName="SPRING" duration="00:00:00.0397710" startTime="2026-12-08T11:24:28.8235074+07:00" endTime="2026-12-08T11:24:28.8646489+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b4fc407a-4d8b-4d51-bfb9-0df044302b52" />
+    <UnitTestResult executionId="aa0b7422-cdc7-43a0-ad7f-b09464de3fb9" testId="2947a29e-974e-23e2-74c4-5bc71e8e8b15" testName="QTKD.Tests.Unit.ContractRulesTests.CTR03_DraftToApproved_IsRejected" computerName="SPRING" duration="00:00:00.0005374" startTime="2026-12-08T11:24:10.7163021+07:00" endTime="2026-12-08T11:24:10.7168273+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aa0b7422-cdc7-43a0-ad7f-b09464de3fb9" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR02_CompleteContract_HasNoErrors" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="2d34aaf8-1663-1f46-1329-bb4d4aa5300b">
+      <Execution id="189fcadf-b487-42a4-9fc1-0eb002d87678" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR02_CompleteContract_HasNoErrors" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC08_ResubmitSameKey_ReturnsFirstResult" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="01327f78-9610-dd53-10b1-5b0ce5d8d726">
+      <Execution id="6fd6434f-b73c-41e4-8fab-2add2a4be37f" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC08_ResubmitSameKey_ReturnsFirstResult" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.RegressionTests.Update_WhileContractIsBeingSubmitted_IsRejected" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="6a6b7dd2-bda1-1f27-0e70-d98690134d22">
+      <Execution id="661f29f4-729d-4765-8912-be6877a7ce4e" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.RegressionTests" name="Update_WhileContractIsBeingSubmitted_IsRejected" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.RegressionTests.DotEnvFile_DoesNotOverrideEnvironmentVariable" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="88a0f095-ea78-4456-7c69-ee12d71356d7">
+      <Execution id="1e31439a-2f71-4b0f-9868-6ea0f3ef7187" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.RegressionTests" name="DotEnvFile_DoesNotOverrideEnvironmentVariable" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_DraftOrRevisionRequested_CanEdit(status: RevisionRequested)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="1726209e-4975-a6c8-a68b-b86a61eb53a3">
+      <Execution id="4706dc61-264c-428b-8593-c3b2a06fa3fe" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_DraftOrRevisionRequested_CanEdit" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR02_CustomerNotFound_ReportsCustomerId" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="a34b4462-4299-3397-4ea6-895ca8769877">
+      <Execution id="f6aa9e2c-a91e-48b8-a2fa-127a71e6a77f" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR02_CustomerNotFound_ReportsCustomerId" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.RegressionTests.Submit_IdempotencyKeyTooLong_Returns400" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="dfd11b59-adaa-d008-f502-300ff5b5be4a">
+      <Execution id="686c4f86-45d3-47fa-8994-a2f825763442" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.RegressionTests" name="Submit_IdempotencyKeyTooLong_Returns400" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC03_EditDraftContract_Succeeds" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="b802306c-9d3b-3e7a-d636-71301946ce9b">
+      <Execution id="5cfae434-699f-4c60-bc2b-679cb587477b" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC03_EditDraftContract_Succeeds" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC02_CreateCustomerWithoutName_IsRejected(name: &quot;&quot;)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="29fedb04-e951-c0c6-ce07-11d7a4195d2f">
+      <Execution id="449154bb-3b5c-42a7-b2cc-7a53f3326fad" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC02_CreateCustomerWithoutName_IsRejected" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC07_SetApprovedThroughUpdate_IsRejected" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="c0938a6d-93e8-4a37-a900-8c063761d4c6">
+      <Execution id="720b03fe-ffea-4607-856c-ed47189757f3" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC07_SetApprovedThroughUpdate_IsRejected" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.RegressionTests.Submit_WhileContractIsBeingEdited_IsRejected" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="e8fa0568-f7cd-a422-9bcc-2adf667f7554">
+      <Execution id="23251afb-0652-4f03-8f8c-3976188d0e3f" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.RegressionTests" name="Submit_WhileContractIsBeingEdited_IsRejected" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC05_SubmitIncompleteContract_IsRejectedAndStaysDraft" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="3f1597e6-ad87-eb93-fb54-4b6eb2423a21">
+      <Execution id="e3ce477b-5f68-4bc8-a236-1b9ab49bed5b" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC05_SubmitIncompleteContract_IsRejectedAndStaysDraft" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR03_DraftToApproved_IsRejected" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="2947a29e-974e-23e2-74c4-5bc71e8e8b15">
+      <Execution id="aa0b7422-cdc7-43a0-ad7f-b09464de3fb9" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR03_DraftToApproved_IsRejected" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC06_SubmitValidContract_BecomesPendingApproval" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="d087624f-a943-8d57-1e5c-abb205e1cda0">
+      <Execution id="d69ef292-f6b0-4e09-9da4-967752a71024" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC06_SubmitValidContract_BecomesPendingApproval" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.Submit_ByAnotherUser_IsForbidden" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="48b9001b-6e5c-37df-82e2-1122023fe5c7">
+      <Execution id="39d1f19e-cb34-443a-aea2-f0462385c920" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="Submit_ByAnotherUser_IsForbidden" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.RegressionTests.AddPriceItem_UnitPriceNotStorable_Returns400(price: &quot;10000000000000000&quot;)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="e5469019-4552-c457-389a-aa219768e7f6">
+      <Execution id="d8f3534a-6080-4503-b699-b89464376715" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.RegressionTests" name="AddPriceItem_UnitPriceNotStorable_Returns400" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC04_EditPendingApprovalContract_IsRejectedAndUnchanged" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="046f5643-6f75-33af-28e8-beea3259e0fa">
+      <Execution id="5f39ca2d-ee83-437b-bb54-a117c69dd79b" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC04_EditPendingApprovalContract_IsRejectedAndUnchanged" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_OtherStatuses_CannotEdit(status: PendingApproval)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="eaf232d1-464b-cf81-2f45-0800c19a9ba4">
+      <Execution id="63943d1a-0b18-4588-9c27-af10d66e963d" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_OtherStatuses_CannotEdit" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_OtherStatuses_CannotEdit(status: Approved)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="7f05ae00-c3fd-cb67-0264-34d3ccf2661b">
+      <Execution id="27df89da-6e12-4a51-9b90-b80c41cd23b6" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_OtherStatuses_CannotEdit" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.RegressionTests.AddPriceItem_UnitPriceNotStorable_Returns400(price: &quot;10.005&quot;)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="eb48e8b7-28d2-ad1d-5ea4-16a4f119ea89">
+      <Execution id="d41b909b-23c2-49b7-b7e3-b1d908f9908a" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.RegressionTests" name="AddPriceItem_UnitPriceNotStorable_Returns400" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.RegressionTests.CreateContract_WithStatusField_IsRejected" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="a3b8bc92-9f00-4493-3efc-3796000c4b5b">
+      <Execution id="b4fc407a-4d8b-4d51-bfb9-0df044302b52" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.RegressionTests" name="CreateContract_WithStatusField_IsRejected" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR01_DraftOrRevisionRequested_CanEdit(status: Draft)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="f0f15c5d-4ee9-e58d-6e8b-ed00f5b8c6d7">
+      <Execution id="247974c7-7992-4eb1-b0c5-61df77adc313" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR01_DraftOrRevisionRequested_CanEdit" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC02_CreateCustomerWithoutName_IsRejected(name: null)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="758d61f6-0bc0-c65d-8f22-04227b3fbf57">
+      <Execution id="f3ad6453-ae2d-416c-957d-d93933dbb56e" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC02_CreateCustomerWithoutName_IsRejected" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR03_DraftToPendingApproval_IsAllowed" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="38dfb04a-cb3b-04fa-8f79-da5b74696ae5">
+      <Execution id="374cff20-eb40-468f-a276-085fb4e26e68" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR03_DraftToPendingApproval_IsAllowed" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.RegressionTests.CreateContract_UserIdTooLong_Returns400" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="8ecaf195-361e-b2b5-271b-d435f2995083">
+      <Execution id="77e63976-6eee-4afb-b6e2-8d0d7b1e078a" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.RegressionTests" name="CreateContract_UserIdTooLong_Returns400" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC08_ResubmitDifferentKey_IsRejected" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="fb1afaeb-41b9-4ab7-8c14-6a3a3fc1a1a7">
+      <Execution id="123832af-0a9b-43b1-905f-885e1ee9f92e" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC08_ResubmitDifferentKey_IsRejected" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC01_CreateValidCustomer_IsSavedAndReadable" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="ff833b9c-f530-e3f5-6891-e584b857a372">
+      <Execution id="52c31b63-7408-4038-bebb-77d18ccb3221" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC01_CreateValidCustomer_IsSavedAndReadable" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC08_ConcurrentSubmits_CreateOnlyOneApproval" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="80bbf68d-2ee4-2f94-f808-6ab4594b8eae">
+      <Execution id="2c9e9aff-5ced-4a64-81a5-4d1a879ec408" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC08_ConcurrentSubmits_CreateOnlyOneApproval" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Unit.ContractRulesTests.CTR02_OneMissingCondition_ReportsExactlyThatField" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="728e8abf-3237-6160-e093-e4e5fe07d56d">
+      <Execution id="96d34ff3-d150-4396-8ab4-6c04db3ade59" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Unit.ContractRulesTests" name="CTR02_OneMissingCondition_ReportsExactlyThatField" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.AcceptanceTests.TC02_CreateCustomerWithoutName_IsRejected(name: &quot;   &quot;)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="42c0039d-aa63-72ea-f331-053ec65e3290">
+      <Execution id="552b25a4-d4e2-4332-b22e-2dc4a21d8f82" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.AcceptanceTests" name="TC02_CreateCustomerWithoutName_IsRejected" />
+    </UnitTest>
+    <UnitTest name="QTKD.Tests.Integration.RegressionTests.AddPriceItem_UnitPriceNotStorable_Returns400(price: &quot;0.001&quot;)" storage="c:\users\vivobook\appdata\local\temp\claude\s\694326879744\scratchpad\art\bin\qtkd.tests\debug\qtkd.tests.dll" id="afc4313b-a9cc-4310-f614-2bca91372ae0">
+      <Execution id="734b58ad-73d3-463c-b041-a682d75cd959" />
+      <TestMethod codeBase="C:\Users\VIVOBOOK\AppData\Local\Temp\claude\s\694326879744\scratchpad\art\bin\QTKD.Tests\debug\QTKD.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="QTKD.Tests.Integration.RegressionTests" name="AddPriceItem_UnitPriceNotStorable_Returns400" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c0938a6d-93e8-4a37-a900-8c063761d4c6" executionId="720b03fe-ffea-4607-856c-ed47189757f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="01327f78-9610-dd53-10b1-5b0ce5d8d726" executionId="6fd6434f-b73c-41e4-8fab-2add2a4be37f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="046f5643-6f75-33af-28e8-beea3259e0fa" executionId="5f39ca2d-ee83-437b-bb54-a117c69dd79b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="758d61f6-0bc0-c65d-8f22-04227b3fbf57" executionId="f3ad6453-ae2d-416c-957d-d93933dbb56e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="79b80bda-1345-4a6c-88c6-aa514f1321b9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="48b9001b-6e5c-37df-82e2-1122023fe5c7" executionId="39d1f19e-cb34-443a-aea2-f0462385c920" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="96d34ff3-d150-4396-8ab4-6c04db3ade59" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6a6b7dd2-bda1-1f27-0e70-d98690134d22" executionId="661f29f4-729d-4765-8912-be6877a7ce4e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1726209e-4975-a6c8-a68b-b86a61eb53a3" executionId="4706dc61-264c-428b-8593-c3b2a06fa3fe" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ff833b9c-f530-e3f5-6891-e584b857a372" executionId="52c31b63-7408-4038-bebb-77d18ccb3221" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dfd11b59-adaa-d008-f502-300ff5b5be4a" executionId="686c4f86-45d3-47fa-8994-a2f825763442" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3f1597e6-ad87-eb93-fb54-4b6eb2423a21" executionId="e3ce477b-5f68-4bc8-a236-1b9ab49bed5b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="88a0f095-ea78-4456-7c69-ee12d71356d7" executionId="1e31439a-2f71-4b0f-9868-6ea0f3ef7187" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="29fedb04-e951-c0c6-ce07-11d7a4195d2f" executionId="449154bb-3b5c-42a7-b2cc-7a53f3326fad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="80bbf68d-2ee4-2f94-f808-6ab4594b8eae" executionId="2c9e9aff-5ced-4a64-81a5-4d1a879ec408" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f0f15c5d-4ee9-e58d-6e8b-ed00f5b8c6d7" executionId="247974c7-7992-4eb1-b0c5-61df77adc313" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="d57d34f1-4547-447c-9cfe-3962f5da4f3a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8ecaf195-361e-b2b5-271b-d435f2995083" executionId="77e63976-6eee-4afb-b6e2-8d0d7b1e078a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e8fa0568-f7cd-a422-9bcc-2adf667f7554" executionId="23251afb-0652-4f03-8f8c-3976188d0e3f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eb48e8b7-28d2-ad1d-5ea4-16a4f119ea89" executionId="d41b909b-23c2-49b7-b7e3-b1d908f9908a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="5aa4a3c1-b000-47cc-a5ab-c4019bb1f78d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="393fdb85-5f93-4036-8a04-fb80c7e113ab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="afc4313b-a9cc-4310-f614-2bca91372ae0" executionId="734b58ad-73d3-463c-b041-a682d75cd959" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="dcc60e65-f82b-4e58-98f4-0740dfcd1b44" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="82707f35-cf44-4c0f-9fc0-fdd184d601fc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eaf232d1-464b-cf81-2f45-0800c19a9ba4" executionId="63943d1a-0b18-4588-9c27-af10d66e963d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f05ae00-c3fd-cb67-0264-34d3ccf2661b" executionId="27df89da-6e12-4a51-9b90-b80c41cd23b6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b802306c-9d3b-3e7a-d636-71301946ce9b" executionId="5cfae434-699f-4c60-bc2b-679cb587477b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="42c0039d-aa63-72ea-f331-053ec65e3290" executionId="552b25a4-d4e2-4332-b22e-2dc4a21d8f82" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="0ec87379-da36-4e4c-b9b1-6ba51ce7a0a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2d34aaf8-1663-1f46-1329-bb4d4aa5300b" executionId="189fcadf-b487-42a4-9fc1-0eb002d87678" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fb1afaeb-41b9-4ab7-8c14-6a3a3fc1a1a7" executionId="123832af-0a9b-43b1-905f-885e1ee9f92e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a34b4462-4299-3397-4ea6-895ca8769877" executionId="f6aa9e2c-a91e-48b8-a2fa-127a71e6a77f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d087624f-a943-8d57-1e5c-abb205e1cda0" executionId="d69ef292-f6b0-4e09-9da4-967752a71024" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="668a2681-b3ad-4d61-9bfc-15cfe269be7b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="38dfb04a-cb3b-04fa-8f79-da5b74696ae5" executionId="374cff20-eb40-468f-a276-085fb4e26e68" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e5469019-4552-c457-389a-aa219768e7f6" executionId="d8f3534a-6080-4503-b699-b89464376715" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="728e8abf-3237-6160-e093-e4e5fe07d56d" executionId="af2cfa16-1281-4fd7-8c00-dbdf5ef78289" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a3b8bc92-9f00-4493-3efc-3796000c4b5b" executionId="b4fc407a-4d8b-4d51-bfb9-0df044302b52" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2947a29e-974e-23e2-74c4-5bc71e8e8b15" executionId="aa0b7422-cdc7-43a0-ad7f-b09464de3fb9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="40" executed="40" passed="40" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.15)&#xD;
+[xUnit.net 00:00:00.71]   Discovering: QTKD.Tests&#xD;
+[xUnit.net 00:00:00.89]   Discovered:  QTKD.Tests&#xD;
+[xUnit.net 00:00:00.98]   Starting:    QTKD.Tests&#xD;
+[testcontainers.org 00:00:00.55] Connected to Docker:&#xD;
+  Host: npipe://./pipe/docker_engine&#xD;
+  Server Version: 28.3.2&#xD;
+  Kernel Version: 6.18.58.1-microsoft-standard-WSL2&#xD;
+  API Version: 1.51&#xD;
+  Operating System: Docker Desktop (containerized)&#xD;
+  Total Memory: 7.58 GB&#xD;
+  Labels: &#xD;
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli&#xD;
+[testcontainers.org 00:00:01.22] Docker container b0b3f590bbce created&#xD;
+[testcontainers.org 00:00:01.56] Start Docker container b0b3f590bbce&#xD;
+[testcontainers.org 00:00:02.32] Wait for Docker container b0b3f590bbce to complete readiness checks&#xD;
+[testcontainers.org 00:00:03.57] Docker container b0b3f590bbce ready&#xD;
+[testcontainers.org 00:00:03.75] Docker container b802b5110334 created&#xD;
+[testcontainers.org 00:00:03.81] Start Docker container b802b5110334&#xD;
+[testcontainers.org 00:00:04.35] Wait for Docker container b802b5110334 to complete readiness checks&#xD;
+[testcontainers.org 00:00:04.40] Execute "pg_isready --host localhost --dbname postgres --username postgres" at Docker container b802b5110334&#xD;
+[testcontainers.org 00:00:05.73] Execute "pg_isready --host localhost --dbname postgres --username postgres" at Docker container b802b5110334&#xD;
+[testcontainers.org 00:00:07.00] Execute "pg_isready --host localhost --dbname postgres --username postgres" at Docker container b802b5110334&#xD;
+[testcontainers.org 00:00:08.37] Execute "pg_isready --host localhost --dbname postgres --username postgres" at Docker container b802b5110334&#xD;
+[testcontainers.org 00:00:08.60] Docker container b802b5110334 ready&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Mini prj PTUD\Ph?n 5\QTKD\src\QTKD.Api&#xD;
+fail: Microsoft.EntityFrameworkCore.Database.Connection[20004]&#xD;
+      An error occurred using the connection to database 'qtkd_test_315c34208456456c9b7cb7227bc4022e' on server 'tcp://127.0.0.1:54930'.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (199ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE DATABASE qtkd_test_315c34208456456c9b7cb7227bc4022e;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (12ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE IF NOT EXISTS "__EFMigrationsHistory" (&#xD;
+          "MigrationId" character varying(150) NOT NULL,&#xD;
+          "ProductVersion" character varying(32) NOT NULL,&#xD;
+          CONSTRAINT "PK___EFMigrationsHistory" PRIMARY KEY ("MigrationId")&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT "MigrationId", "ProductVersion"&#xD;
+      FROM "__EFMigrationsHistory"&#xD;
+      ORDER BY "MigrationId";&#xD;
+info: Microsoft.EntityFrameworkCore.Migrations[20402]&#xD;
+      Applying migration '20261123074523_InitialCreate'.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE customers (&#xD;
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,&#xD;
+          "Name" character varying(200) NOT NULL,&#xD;
+          "Status" character varying(20) NOT NULL,&#xD;
+          CONSTRAINT "PK_customers" PRIMARY KEY ("Id")&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (11ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE price_lists (&#xD;
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,&#xD;
+          "Name" character varying(200) NOT NULL,&#xD;
+          "EffectiveDate" date NOT NULL,&#xD;
+          CONSTRAINT "PK_price_lists" PRIMARY KEY ("Id")&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (17ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE contracts (&#xD;
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,&#xD;
+          "ContractNo" character varying(50) NOT NULL,&#xD;
+          "CustomerId" integer NOT NULL,&#xD;
+          "StartDate" date NOT NULL,&#xD;
+          "EndDate" date NOT NULL,&#xD;
+          "Status" character varying(30) NOT NULL,&#xD;
+          CONSTRAINT "PK_contracts" PRIMARY KEY ("Id"),&#xD;
+          CONSTRAINT "FK_contracts_customers_CustomerId" FOREIGN KEY ("CustomerId") REFERENCES customers ("Id") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (18ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE price_items (&#xD;
+          "PriceListId" integer NOT NULL,&#xD;
+          "ServiceCode" character varying(50) NOT NULL,&#xD;
+          "UnitPrice" numeric(18,2) NOT NULL,&#xD;
+          CONSTRAINT "PK_price_items" PRIMARY KEY ("PriceListId", "ServiceCode"),&#xD;
+          CONSTRAINT "FK_price_items_price_lists_PriceListId" FOREIGN KEY ("PriceListId") REFERENCES price_lists ("Id") ON DELETE CASCADE&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (20ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Id", "Name", "Status")&#xD;
+      VALUES (1, 'C�ng ty Minh Ph�t', 'Active');&#xD;
+      INSERT INTO customers ("Id", "Name", "Status")&#xD;
+      VALUES (2, 'C�ng ty An Khang', 'Active');&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (16ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO price_lists ("Id", "EffectiveDate", "Name")&#xD;
+      VALUES (1, DATE '2026-01-01', 'B?ng gi� 2026');&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("Id", "ContractNo", "CustomerId", "EndDate", "StartDate", "Status")&#xD;
+      VALUES (1, 'HD-2026-018', 1, DATE '2026-12-31', DATE '2026-01-01', 'Draft');&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (14ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO price_items ("PriceListId", "ServiceCode", "UnitPrice")&#xD;
+      VALUES (1, 'SVC-HOSTING', 1500000.0);&#xD;
+      INSERT INTO price_items ("PriceListId", "ServiceCode", "UnitPrice")&#xD;
+      VALUES (1, 'SVC-SUPPORT', 500000.0);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_contracts_ContractNo" ON contracts ("ContractNo");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_contracts_CustomerId" ON contracts ("CustomerId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT setval(&#xD;
+    pg_get_serial_sequence('customers', 'Id'),&#xD;
+    GREATEST(&#xD;
+        (SELECT MAX("Id") FROM customers) + 1,&#xD;
+        nextval(pg_get_serial_sequence('customers', 'Id'))),&#xD;
+    false);&#xD;
+      SELECT setval(&#xD;
+    pg_get_serial_sequence('price_lists', 'Id'),&#xD;
+    GREATEST(&#xD;
+        (SELECT MAX("Id") FROM price_lists) + 1,&#xD;
+        nextval(pg_get_serial_sequence('price_lists', 'Id'))),&#xD;
+    false);&#xD;
+      SELECT setval(&#xD;
+    pg_get_serial_sequence('contracts', 'Id'),&#xD;
+    GREATEST(&#xD;
+        (SELECT MAX("Id") FROM contracts) + 1,&#xD;
+        nextval(pg_get_serial_sequence('contracts', 'Id'))),&#xD;
+    false);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")&#xD;
+      VALUES ('20261123074523_InitialCreate', '10.0.13');&#xD;
+info: Microsoft.EntityFrameworkCore.Migrations[20402]&#xD;
+      Applying migration '20261202032146_Week06_SubmitContract'.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      ALTER TABLE customers ADD "Email" character varying(200);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      ALTER TABLE customers ADD "Phone" character varying(20);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      ALTER TABLE contracts ADD "CreatedBy" character varying(100) NOT NULL DEFAULT '';&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      ALTER TABLE contracts ADD "Name" character varying(200);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      ALTER TABLE contracts ADD "Region" character varying(100);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      ALTER TABLE contracts ADD "ServiceCode" character varying(50);&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE approval_instances (&#xD;
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,&#xD;
+          "ContractId" integer NOT NULL,&#xD;
+          "IdempotencyKey" character varying(100) NOT NULL,&#xD;
+          "Status" character varying(20) NOT NULL,&#xD;
+          "SubmittedBy" character varying(100) NOT NULL,&#xD;
+          "SubmittedAt" timestamp with time zone NOT NULL,&#xD;
+          "Comment" character varying(1000) NOT NULL,&#xD;
+          "CurrentStep" character varying(100) NOT NULL,&#xD;
+          "CurrentApprover" character varying(200) NOT NULL,&#xD;
+          "DueAt" timestamp with time zone NOT NULL,&#xD;
+          CONSTRAINT "PK_approval_instances" PRIMARY KEY ("Id"),&#xD;
+          CONSTRAINT "FK_approval_instances_contracts_ContractId" FOREIGN KEY ("ContractId") REFERENCES contracts ("Id") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (9ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE TABLE contract_histories (&#xD;
+          "Id" integer GENERATED BY DEFAULT AS IDENTITY,&#xD;
+          "ContractId" integer NOT NULL,&#xD;
+          "Action" character varying(50) NOT NULL,&#xD;
+          "FromStatus" character varying(30),&#xD;
+          "ToStatus" character varying(30) NOT NULL,&#xD;
+          "PerformedBy" character varying(100) NOT NULL,&#xD;
+          "PerformedAt" timestamp with time zone NOT NULL,&#xD;
+          "Comment" character varying(1000),&#xD;
+          CONSTRAINT "PK_contract_histories" PRIMARY KEY ("Id"),&#xD;
+          CONSTRAINT "FK_contract_histories_contracts_ContractId" FOREIGN KEY ("ContractId") REFERENCES contracts ("Id") ON DELETE RESTRICT&#xD;
+      );&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE contracts SET "CreatedBy" = 'sales01', "Name" = NULL, "Region" = NULL, "ServiceCode" = NULL&#xD;
+      WHERE "Id" = 1;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE customers SET "Email" = 'lienhe@minhphat.vn', "Phone" = '0901234567'&#xD;
+      WHERE "Id" = 1;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE customers SET "Email" = NULL, "Phone" = NULL&#xD;
+      WHERE "Id" = 2;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_approval_instances_ContractId" ON approval_instances ("ContractId") WHERE "Status" = 'Pending';&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE UNIQUE INDEX "IX_approval_instances_ContractId_IdempotencyKey" ON approval_instances ("ContractId", "IdempotencyKey");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      CREATE INDEX "IX_contract_histories_ContractId" ON contract_histories ("ContractId");&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")&#xD;
+      VALUES ('20261202032146_Week06_SubmitContract', '10.0.13');&#xD;
+info: Microsoft.EntityFrameworkCore.Migrations[20402]&#xD;
+      Applying migration '20261208042339_Week07_ContractConcurrency'.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      LOCK TABLE "__EFMigrationsHistory" IN ACCESS EXCLUSIVE MODE&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO "__EFMigrationsHistory" ("MigrationId", "ProductVersion")&#xD;
+      VALUES ('20261208042339_Week07_ContractConcurrency', '10.0.13');&#xD;
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]&#xD;
+      Failed to determine the https port for redirect.&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (78ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (11ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (17ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (7ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?', @p1='?', @p2='?', @p4='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE contracts SET "Name" = @p0, "Region" = @p1, "ServiceCode" = @p2&#xD;
+      WHERE "Id" = @p3 AND xmin = @p4&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @contract_Id&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application started. Press Ctrl+C to shut down.&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Hosting environment: Development&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Content root path: D:\Mini prj PTUD\Ph?n 5\QTKD\src\QTKD.Api&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contract_Id&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = 'HD-LONG-USER')&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = 'HD-WITH-STATUS')&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@priceListId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM price_lists AS p&#xD;
+          WHERE p."Id" = @priceListId)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM price_items AS p&#xD;
+          WHERE p."ServiceCode" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@priceListId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM price_lists AS p&#xD;
+          WHERE p."Id" = @priceListId)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM price_items AS p&#xD;
+          WHERE p."ServiceCode" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@priceListId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM price_lists AS p&#xD;
+          WHERE p."Id" = @priceListId)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@code='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM price_items AS p&#xD;
+          WHERE p."ServiceCode" = @code)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?', @p1='?', @p2='?', @p4='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE contracts SET "Name" = @p0, "Region" = @p1, "ServiceCode" = @p2&#xD;
+      WHERE "Id" = @p3 AND xmin = @p4&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @contract_Id&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contract_Id&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (15ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (15ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (16ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (15ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (17ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (14ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (18ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (13ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (9ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (13ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (9ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+fail: Microsoft.EntityFrameworkCore.Database.Command[20102]&#xD;
+      Failed executing DbCommand (17ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+fail: Microsoft.EntityFrameworkCore.Database.Command[20102]&#xD;
+      Failed executing DbCommand (14ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+fail: Microsoft.EntityFrameworkCore.Database.Command[20102]&#xD;
+      Failed executing DbCommand (8ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (15ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (9ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (10ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+fail: Microsoft.EntityFrameworkCore.Database.Command[20102]&#xD;
+      Failed executing DbCommand (5ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+fail: Microsoft.EntityFrameworkCore.Update[10000]&#xD;
+      An exception occurred in the database while saving changes for context type 'QTKD.Api.Data.QtkdDbContext'.&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23505&#xD;
+          MessageText: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+          SchemaName: public&#xD;
+          TableName: approval_instances&#xD;
+          ConstraintName: IX_approval_instances_ContractId&#xD;
+          File: nbtinsert.c&#xD;
+          Line: 666&#xD;
+          Routine: _bt_check_unique&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23505&#xD;
+          MessageText: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+          SchemaName: public&#xD;
+          TableName: approval_instances&#xD;
+          ConstraintName: IX_approval_instances_ContractId&#xD;
+          File: nbtinsert.c&#xD;
+          Line: 666&#xD;
+          Routine: _bt_check_unique&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+fail: Microsoft.EntityFrameworkCore.Update[10000]&#xD;
+      An exception occurred in the database while saving changes for context type 'QTKD.Api.Data.QtkdDbContext'.&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23505&#xD;
+          MessageText: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+          SchemaName: public&#xD;
+          TableName: approval_instances&#xD;
+          ConstraintName: IX_approval_instances_ContractId&#xD;
+          File: nbtinsert.c&#xD;
+          Line: 666&#xD;
+          Routine: _bt_check_unique&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23505&#xD;
+          MessageText: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+          SchemaName: public&#xD;
+          TableName: approval_instances&#xD;
+          ConstraintName: IX_approval_instances_ContractId&#xD;
+          File: nbtinsert.c&#xD;
+          Line: 666&#xD;
+          Routine: _bt_check_unique&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+fail: Microsoft.EntityFrameworkCore.Update[10000]&#xD;
+      An exception occurred in the database while saving changes for context type 'QTKD.Api.Data.QtkdDbContext'.&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23505&#xD;
+          MessageText: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+          SchemaName: public&#xD;
+          TableName: approval_instances&#xD;
+          ConstraintName: IX_approval_instances_ContractId&#xD;
+          File: nbtinsert.c&#xD;
+          Line: 666&#xD;
+          Routine: _bt_check_unique&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23505&#xD;
+          MessageText: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+          SchemaName: public&#xD;
+          TableName: approval_instances&#xD;
+          ConstraintName: IX_approval_instances_ContractId&#xD;
+          File: nbtinsert.c&#xD;
+          Line: 666&#xD;
+          Routine: _bt_check_unique&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+fail: Microsoft.EntityFrameworkCore.Update[10000]&#xD;
+      An exception occurred in the database while saving changes for context type 'QTKD.Api.Data.QtkdDbContext'.&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23505&#xD;
+          MessageText: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+          SchemaName: public&#xD;
+          TableName: approval_instances&#xD;
+          ConstraintName: IX_approval_instances_ContractId&#xD;
+          File: nbtinsert.c&#xD;
+          Line: 666&#xD;
+          Routine: _bt_check_unique&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+      Microsoft.EntityFrameworkCore.DbUpdateException: An error occurred while saving the entity changes. See the inner exception for details.&#xD;
+       ---&gt; Npgsql.PostgresException (0x80004005): 23505: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+      DETAIL: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+         at Npgsql.Internal.NpgsqlConnector.ReadMessageLong(Boolean async, DataRowLoadingMode dataRowLoadingMode, Boolean readingNotifications, Boolean isReadingPrependedMessage)&#xD;
+         at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource&lt;TResult&gt;.GetResult(Int16 token)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlDataReader.NextResult(Boolean async, Boolean isConsuming, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteReader(Boolean async, CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Npgsql.NpgsqlCommand.ExecuteDbDataReaderAsync(CommandBehavior behavior, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReaderAsync(RelationalCommandParameterObject parameterObject, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+        Exception data:&#xD;
+          Severity: ERROR&#xD;
+          SqlState: 23505&#xD;
+          MessageText: duplicate key value violates unique constraint "IX_approval_instances_ContractId"&#xD;
+          Detail: Detail redacted as it may contain sensitive data. Specify 'Include Error Detail' in the connection string to include this information.&#xD;
+          SchemaName: public&#xD;
+          TableName: approval_instances&#xD;
+          ConstraintName: IX_approval_instances_ContractId&#xD;
+          File: nbtinsert.c&#xD;
+          Line: 666&#xD;
+          Routine: _bt_check_unique&#xD;
+         --- End of inner exception stack trace ---&#xD;
+         at Microsoft.EntityFrameworkCore.Update.ReaderModificationCommandBatch.ExecuteAsync(IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Update.Internal.BatchExecutor.ExecuteAsync(IEnumerable`1 commandBatches, IRelationalConnection connection, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.Storage.RelationalDatabase.SaveChangesAsync(IList`1 entries, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(IList`1 entriesToSave, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.ChangeTracking.Internal.StateManager.SaveChangesAsync(StateManager stateManager, Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+         at Npgsql.EntityFrameworkCore.PostgreSQL.Storage.Internal.NpgsqlExecutionStrategy.ExecuteAsync[TState,TResult](TState state, Func`4 operation, Func`4 verifySucceeded, CancellationToken cancellationToken)&#xD;
+         at Microsoft.EntityFrameworkCore.DbContext.SaveChangesAsync(Boolean acceptAllChangesOnSuccess, CancellationToken cancellationToken)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[@contractId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM customers AS c&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM customers AS c&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM customers AS c&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM customers AS c&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM customers AS c&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM customers AS c&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Name", c."Phone", c."Email", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@created_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @created_Id&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?', @p1='?', @p2='?', @p4='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE contracts SET "Name" = @p0, "Region" = @p1, "ServiceCode" = @p2&#xD;
+      WHERE "Id" = @p3 AND xmin = @p4&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM contract_histories AS c&#xD;
+      WHERE c."ContractId" = @contract_Id AND c."Action" = 'Submit'&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (10ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (55ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (5ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p3='?' (DbType = Int32), @p0='?', @p1='?', @p2='?', @p4='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      UPDATE contracts SET "Name" = @p0, "Region" = @p1, "ServiceCode" = @p2&#xD;
+      WHERE "Id" = @p3 AND xmin = @p4&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[@p0='?', @p1='?' (DbType = Int32), @p2='?', @p3='?', @p4='?' (DbType = DateTime), @p5='?', @p6='?', @p7='?' (DbType = DateTime), @p8='?', @p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?', @p17='?' (DbType = Int32), @p16='?', @p18='?' (DbType = Object)], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO approval_instances ("Comment", "ContractId", "CurrentApprover", "CurrentStep", "DueAt", "IdempotencyKey", "Status", "SubmittedAt", "SubmittedBy")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id";&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+      UPDATE contracts SET "Status" = @p16&#xD;
+      WHERE "Id" = @p17 AND xmin = @p18&#xD;
+      RETURNING xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CustomerId", c0."Name", c."Name", c."Region", c."ServiceCode", c."StartDate", c."EndDate", c."Status", c."CreatedBy"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contract_Id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Action", c."Comment", c."ContractId", c."FromStatus", c."PerformedAt", c."PerformedBy", c."ToStatus"&#xD;
+      FROM contract_histories AS c&#xD;
+      WHERE c."ContractId" = @contract_Id AND c."Action" = 'Submit'&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (6ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32), @key='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT a."Id", a."Comment", a."ContractId", a."CurrentApprover", a."CurrentStep", a."DueAt", a."IdempotencyKey", a."Status", a."SubmittedAt", a."SubmittedBy"&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId AND a."IdempotencyKey" = @key&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@contractId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT count(*)::int&#xD;
+      FROM approval_instances AS a&#xD;
+      WHERE a."ContractId" = @contractId&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?', @p3='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO customers ("Email", "Name", "Phone", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (4ms) [Parameters=[@request_CustomerId='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."Email", c."Name", c."Phone", c."Status"&#xD;
+      FROM customers AS c&#xD;
+      WHERE c."Id" = @request_CustomerId&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@contractNo='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT EXISTS (&#xD;
+          SELECT 1&#xD;
+          FROM contracts AS c&#xD;
+          WHERE c."ContractNo" = @contractNo)&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (3ms) [Parameters=[@p0='?', @p1='?', @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?', @p5='?', @p6='?', @p7='?' (DbType = Date), @p8='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contracts ("ContractNo", "CreatedBy", "CustomerId", "EndDate", "Name", "Region", "ServiceCode", "StartDate", "Status")&#xD;
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8)&#xD;
+      RETURNING "Id", xmin;&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@p9='?', @p10='?', @p11='?' (DbType = Int32), @p12='?', @p13='?' (DbType = DateTime), @p14='?', @p15='?'], CommandType='Text', CommandTimeout='30']&#xD;
+      INSERT INTO contract_histories ("Action", "Comment", "ContractId", "FromStatus", "PerformedAt", "PerformedBy", "ToStatus")&#xD;
+      VALUES (@p9, @p10, @p11, @p12, @p13, @p14, @p15)&#xD;
+      RETURNING "Id";&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin, c0."Id", c0."Email", c0."Name", c0."Phone", c0."Status"&#xD;
+      FROM contracts AS c&#xD;
+      INNER JOIN customers AS c0 ON c."CustomerId" = c0."Id"&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT c."Id", c."ContractNo", c."CreatedBy", c."CustomerId", c."EndDate", c."Name", c."Region", c."ServiceCode", c."StartDate", c."Status", c.xmin&#xD;
+      FROM contracts AS c&#xD;
+      WHERE c."Id" = @id&#xD;
+      LIMIT 2&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      SELECT 1&#xD;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]&#xD;
+      Executed DbCommand (14ms) [Parameters=[], CommandType='Text', CommandTimeout='30']&#xD;
+      DROP DATABASE qtkd_test_315c34208456456c9b7cb7227bc4022e WITH (FORCE);&#xD;
+info: Microsoft.Hosting.Lifetime[0]&#xD;
+      Application is shutting down...&#xD;
+[testcontainers.org 00:00:19.85] Delete Docker container b802b5110334&#xD;
+[xUnit.net 00:00:21.82]   Finished:    QTKD.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

@@ -1,3 +1,4 @@
+using System.ComponentModel.DataAnnotations;
 using Microsoft.AspNetCore.Mvc;
 using QTKD.Api.DTOs;
 using QTKD.Api.Services;
@@ -32,7 +33,7 @@ public class ContractsController(IContractService service) : ControllerBase
     [ProducesResponseType<ProblemDetails>(StatusCodes.Status409Conflict)]
     public async Task<IActionResult> Create(
         CreateContractRequest request,
-        [FromHeader(Name = "X-User-Id")] string? userId,
+        [FromHeader(Name = "X-User-Id"), MaxLength(100)] string? userId,
         CancellationToken ct)
         => this.ToResult(await service.CreateAsync(userId, request, ct),
             c => CreatedAtAction(nameof(GetById), new { id = c.Id }, c));
@@ -60,8 +61,8 @@ public class ContractsController(IContractService service) : ControllerBase
     public async Task<IActionResult> Submit(
         int id,
         SubmitContractRequest request,
-        [FromHeader(Name = "X-User-Id")] string? userId,
-        [FromHeader(Name = "Idempotency-Key")] string? idempotencyKey,
+        [FromHeader(Name = "X-User-Id"), MaxLength(100)] string? userId,
+        [FromHeader(Name = "Idempotency-Key"), MaxLength(100)] string? idempotencyKey,
         CancellationToken ct)
         => this.ToResult(await service.SubmitAsync(id, userId, idempotencyKey, request, ct), Ok);
 }

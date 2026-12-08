@@ -7,6 +7,8 @@ namespace QTKD.Api.Services;
 
 public class PricingService(QtkdDbContext db) : IPricingService
 {
+    private const decimal MaxUnitPrice = 9_999_999_999_999_999.99m;
+
     public async Task<IReadOnlyList<PriceListResponse>> GetPriceListsAsync(CancellationToken ct = default)
         => await db.PriceLists.AsNoTracking().OrderBy(p => p.Id)
             .Select(p => new PriceListResponse(p.Id, p.Name, p.EffectiveDate))
@@ -56,6 +58,9 @@ public class PricingService(QtkdDbContext db) : IPricingService
         var errors = new Dictionary<string, string[]>();
         if (string.IsNullOrWhiteSpace(request.ServiceCode)) errors["serviceCode"] = ["Mã dịch vụ là bắt buộc."];
         if (request.UnitPrice <= 0) errors["unitPrice"] = ["Đơn giá phải lớn hơn 0."];
+        // Cột UnitPrice là numeric(18,2): chặn giá trị bị làm tròn âm thầm hoặc tràn số.
+        else if (request.UnitPrice > MaxUnitPrice || decimal.Round(request.UnitPrice, 2) != request.UnitPrice)
+            errors["unitPrice"] = ["Đơn giá tối đa 16 chữ số phần nguyên và 2 chữ số thập phân."];
         if (errors.Count > 0)
             return Result<PriceItemResponse>.Invalid("VALIDATION_FAILED", "Dữ liệu không hợp lệ.", errors);
 
