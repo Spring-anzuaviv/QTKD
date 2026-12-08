@@ -36,12 +36,12 @@ Không có TC nào phải chạy thủ công. Mã TC ở đây theo đề tuần
 
 | # | Cách tái hiện | Trước sửa | Nguyên nhân | Cách sửa | Commit |
 |---|---|---|---|---|---|
-| 1 | `PUT /api/contracts/{id}` kèm `"status":"Approved"` | 200 (trạng thái vẫn Draft nhưng yêu cầu không bị từ chối, các trường khác vẫn bị ghi) | JSON bỏ qua trường lạ | `UpdateContractRequest` từ chối trường lạ → 400 | _điền sau khi commit_ |
-| 2 | Submit với `Idempotency-Key` dài 101 ký tự | 500 | Không kiểm tra độ dài, DB báo lỗi `varchar(100)` | `[MaxLength(100)]` ở header → 400 | _điền sau khi commit_ |
-| 3 | Tạo Contract với `X-User-Id` dài 101 ký tự | 500 | Như trên | Như trên | _điền sau khi commit_ |
-| 4 | Thêm PriceItem `unitPrice` = 0.001 hoặc 10.005 | 201, giá bị làm tròn âm thầm (0.001 thành 0.00) | Chỉ kiểm tra `> 0`, cột là `numeric(18,2)` | Tối đa 2 chữ số thập phân → 400 | _điền sau khi commit_ |
-| 5 | Thêm PriceItem `unitPrice` = 10^16 | 409 `PRICE_ITEM_DUPLICATE` (báo sai lỗi) | Tràn số bị `catch (DbUpdateException)` coi là trùng | Chặn giá trị tối đa → 400 | _điền sau khi commit_ |
-| 6 | Đặt biến môi trường `ConnectionStrings__QtkdDb` khi đã có file `.env` | API dùng chuỗi trong `.env` (có thể ghi nhầm vào database thật) | `DotNetEnv` mặc định ghi đè biến môi trường | `Env.NoClobber()` | _điền sau khi commit_ |
+| 1 | `PUT /api/contracts/{id}` kèm `"status":"Approved"` | 200 (trạng thái vẫn Draft nhưng yêu cầu không bị từ chối, các trường khác vẫn bị ghi) | JSON bỏ qua trường lạ | `UpdateContractRequest` từ chối trường lạ → 400 | `7f26c2f` |
+| 2 | Submit với `Idempotency-Key` dài 101 ký tự | 500 | Không kiểm tra độ dài, DB báo lỗi `varchar(100)` | `[MaxLength(100)]` ở header → 400 | `7f26c2f` |
+| 3 | Tạo Contract với `X-User-Id` dài 101 ký tự | 500 | Như trên | Như trên | `7f26c2f` |
+| 4 | Thêm PriceItem `unitPrice` = 0.001 hoặc 10.005 | 201, giá bị làm tròn âm thầm (0.001 thành 0.00) | Chỉ kiểm tra `> 0`, cột là `numeric(18,2)` | Tối đa 2 chữ số thập phân → 400 | `7f26c2f` |
+| 5 | Thêm PriceItem `unitPrice` = 10^16 | 409 `PRICE_ITEM_DUPLICATE` (báo sai lỗi) | Tràn số bị `catch (DbUpdateException)` coi là trùng | Chặn giá trị tối đa → 400 | `7f26c2f` |
+| 6 | Đặt biến môi trường `ConnectionStrings__QtkdDb` khi đã có file `.env` | API dùng chuỗi trong `.env` (có thể ghi nhầm vào database thật) | `DotNetEnv` mặc định ghi đè biến môi trường | `Env.NoClobber()` | `7f26c2f` |
 
 Test tái hiện lỗi 2–6: `RegressionTests`; lỗi 1: `TC07`.
 

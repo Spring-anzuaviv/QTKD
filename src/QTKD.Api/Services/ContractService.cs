@@ -112,7 +112,15 @@ public class ContractService(QtkdDbContext db, TimeProvider clock) : IContractSe
         contract.StartDate = request.StartDate;
         contract.EndDate = request.EndDate;
         // Status KHÔNG nhận từ request => không thể nhảy Draft -> Approved qua PUT (CTR-03).
-        await db.SaveChangesAsync(ct);
+        try
+        {
+            await db.SaveChangesAsync(ct);
+        }
+        catch (DbUpdateConcurrencyException)
+        {
+            return Result<ContractResponse>.Fail(ErrorKind.Conflict, "CONTRACT_MODIFIED",
+                "Hợp đồng vừa được thay đổi bởi yêu cầu khác, hãy tải lại rồi thử lại.");
+        }
         return Result<ContractResponse>.Ok(ToResponse(contract, customer!.Name));
     }
 
@@ -191,17 +199,20 @@ public class ContractService(QtkdDbContext db, TimeProvider clock) : IContractSe
         {
             await db.SaveChangesAsync(ct);
         }
-        catch (DbUpdateException ex) when (IsUniqueViolation(ex))
+        catch (DbUpdateException ex) when (ex is DbUpdateConcurrencyException || IsUniqueViolation(ex))
         {
             // AC05: request đồng thời cùng vượt qua kiểm tra; DB (unique index) chỉ cho một request thắng.
             db.ChangeTracker.Clear();
             var winner = await FindByKeyAsync(id, idempotencyKey, ct);
+            var fresh = await db.Contracts.AsNoTracking().FirstAsync(c => c.Id == id, ct);
             if (winner is not null)
             {
-                var fresh = await db.Contracts.AsNoTracking().FirstAsync(c => c.Id == id, ct);
                 return Result<SubmitContractResponse>.Ok(ToSubmitResponse(fresh, winner, alreadySubmitted: true));
             }
-            return Fail(ErrorKind.Conflict, "CONTRACT_INVALID_STATE", "Hợp đồng đã được gửi duyệt bởi yêu cầu khác.");
+            // Vẫn Draft nghĩa là bị sửa (không phải bị gửi) trong lúc đang kiểm tra: người gửi cần xem lại.
+            return fresh.Status == ContractStatus.Draft
+                ? Fail(ErrorKind.Conflict, "CONTRACT_MODIFIED", "Hợp đồng vừa được sửa, hãy tải lại rồi gửi lại.")
+                : Fail(ErrorKind.Conflict, "CONTRACT_INVALID_STATE", "Hợp đồng đã được gửi duyệt bởi yêu cầu khác.");
         }
 
         // 7. Thành công.

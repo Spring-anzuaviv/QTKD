@@ -14,6 +14,7 @@ public record UpdateCustomerRequest(
     [MaxLength(200), EmailAddress] string? Email);
 
 /// <summary>Lúc tạo (Draft) chỉ bắt buộc số hợp đồng, khách hàng và ngày; các trường còn lại bổ sung sau, chặn ở bước gửi duyệt.</summary>
+[JsonUnmappedMemberHandling(JsonUnmappedMemberHandling.Disallow)]
 public record CreateContractRequest(
     [Required, MaxLength(50)] string ContractNo,
     int CustomerId,

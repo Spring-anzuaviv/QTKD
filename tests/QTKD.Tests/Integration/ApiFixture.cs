@@ -4,6 +4,7 @@ using System.Text.Json.Serialization;
 using Microsoft.AspNetCore.Mvc.Testing;
 using Microsoft.AspNetCore.TestHost;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Diagnostics;
 using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DependencyInjection.Extensions;
@@ -21,6 +22,11 @@ namespace QTKD.Tests.Integration;
 /// </summary>
 public class ApiFixture : IAsyncLifetime
 {
+    private readonly BeforeSaveHook _hook = new();
+
+    /// <summary>Chạy action ngay trước lần SaveChanges kế tiếp, để tái hiện hai request chen nhau.</summary>
+    public void BeforeNextSave(Func<Task> action) => _hook.Next = action;
+
     public static readonly JsonSerializerOptions Json = new(JsonSerializerDefaults.Web)
     {
         Converters = { new JsonStringEnumConverter() }
@@ -50,7 +56,7 @@ public class ApiFixture : IAsyncLifetime
         {
             services.RemoveAll<DbContextOptions<QtkdDbContext>>();
             services.RemoveAll<IDbContextOptionsConfiguration<QtkdDbContext>>();
-            services.AddDbContext<QtkdDbContext>(o => o.UseNpgsql(_connectionString));
+            services.AddDbContext<QtkdDbContext>(o => o.UseNpgsql(_connectionString).AddInterceptors(_hook));
         }));
         Client = _factory.CreateClient();
 
@@ -117,6 +123,19 @@ public class ApiFixture : IAsyncLifetime
     public Task<HttpResponseMessage> Submit(int contractId, string key)
         => Send(HttpMethod.Post, $"/api/contracts/{contractId}/submit",
             new { confirmed = true, comment = "Gửi duyệt" }, userId: "sales01", idempotencyKey: key);
+}
+
+public class BeforeSaveHook : SaveChangesInterceptor
+{
+    public Func<Task>? Next;
+
+    public override async ValueTask<InterceptionResult<int>> SavingChangesAsync(
+        DbContextEventData eventData, InterceptionResult<int> result, CancellationToken cancellationToken = default)
+    {
+        var action = Interlocked.Exchange(ref Next, null); // chỉ chạy một lần
+        if (action is not null) await action();
+        return result;
+    }
 }
 
 [CollectionDefinition("api")]

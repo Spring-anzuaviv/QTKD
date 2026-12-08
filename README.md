@@ -1,4 +1,4 @@
-# QTKD – Hệ thống Quản trị Kinh doanh (Phase 2, Tuần 05–07)
+﻿# QTKD – Hệ thống Quản trị Kinh doanh (Phase 2, Tuần 05–07)
 
 Web API quản lý Customer, Contract, PriceList/PriceItem: ASP.NET Core (.NET 10) + EF Core + PostgreSQL (Supabase).
 Tuần 05 chuẩn bị nền tảng: entity, database, dữ liệu mẫu và 2 endpoint đọc dữ liệu. Tuần 06–07 tiếp tục trên cùng repository này.
@@ -45,6 +45,7 @@ Cách khác: `dotnet user-secrets set "ConnectionStrings:QtkdDb" "<chuoi_ket_noi
 
 ```powershell
 dotnet tool restore
+dotnet restore
 dotnet ef database update --project src/QTKD.Api
 ```
 

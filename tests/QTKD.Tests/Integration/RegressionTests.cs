@@ -49,6 +49,60 @@ public class RegressionTests(ApiFixture api)
         Assert.False(await api.WithDb(db => db.PriceItems.AnyAsync(i => i.ServiceCode == code)));
     }
 
+    [Fact]
+    public async Task Update_WhileContractIsBeingSubmitted_IsRejected()
+    {
+        var contract = await api.CreateContract();
+        HttpResponseMessage? submit = null;
+        api.BeforeNextSave(async () => submit = await api.Submit(contract.Id, "race-put"));
+
+        // PUT đã đọc thấy Draft, nhưng hợp đồng được gửi duyệt trước khi PUT kịp lưu.
+        var response = await api.Send(HttpMethod.Put, $"/api/contracts/{contract.Id}", new
+        {
+            customerId = contract.CustomerId, startDate = contract.StartDate, endDate = contract.EndDate, name = "Ghi đè"
+        });
+
+        Assert.Equal(HttpStatusCode.OK, submit!.StatusCode);
+        Assert.Equal(HttpStatusCode.Conflict, response.StatusCode);
+        var row = await api.WithDb(db => db.Contracts.AsNoTracking().SingleAsync(c => c.Id == contract.Id));
+        Assert.Equal(("HĐ hosting", "Miền Nam", "PendingApproval"), (row.Name, row.Region, row.Status.ToString()));
+    }
+
+    [Fact]
+    public async Task Submit_WhileContractIsBeingEdited_IsRejected()
+    {
+        var contract = await api.CreateContract();
+        HttpResponseMessage? update = null;
+        api.BeforeNextSave(async () => update = await api.Send(HttpMethod.Put, $"/api/contracts/{contract.Id}", new
+        {
+            customerId = contract.CustomerId, startDate = contract.StartDate, endDate = contract.EndDate
+        }));
+
+        // Submit đã kiểm tra CTR-02 đạt, nhưng PUT xóa name/region/serviceCode trước khi submit lưu.
+        var response = await api.Submit(contract.Id, "race-submit");
+
+        Assert.Equal(HttpStatusCode.OK, update!.StatusCode);
+        Assert.Equal(HttpStatusCode.Conflict, response.StatusCode);
+        var row = await api.WithDb(db => db.Contracts.AsNoTracking().SingleAsync(c => c.Id == contract.Id));
+        Assert.Equal("Draft", row.Status.ToString());
+        Assert.Equal(0, await api.WithDb(db => db.ApprovalInstances.CountAsync(a => a.ContractId == contract.Id)));
+    }
+
+    [Fact]
+    public async Task CreateContract_WithStatusField_IsRejected()
+    {
+        var customer = await api.CreateCustomer();
+
+        var response = await api.Send(HttpMethod.Post, "/api/contracts", new
+        {
+            contractNo = "HD-WITH-STATUS", customerId = customer.Id, startDate = "2026-01-01",
+            endDate = "2026-12-31", status = "Approved"
+        }, userId: "sales01");
+
+        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+        Assert.False(await api.WithDb(db => db.Contracts.AnyAsync(c => c.ContractNo == "HD-WITH-STATUS")));
+    }
+
     /// <summary>File .env không được ghi đè biến môi trường đã đặt sẵn (CI, test, máy chủ).</summary>
     [Fact]
     public void DotEnvFile_DoesNotOverrideEnvironmentVariable()

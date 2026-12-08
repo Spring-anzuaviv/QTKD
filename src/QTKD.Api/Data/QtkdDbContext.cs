@@ -43,6 +43,9 @@ public class QtkdDbContext : DbContext
             e.Property(x => x.CreatedBy).IsRequired().HasMaxLength(100);
             e.Property(x => x.Status).HasConversion<string>().HasMaxLength(30);
             e.HasIndex(x => x.ContractNo).IsUnique();
+            // Concurrency token (cột hệ thống xmin của PostgreSQL): nếu hợp đồng bị đổi sau khi đã đọc thì
+            // lần lưu sau thất bại, tránh PUT và submit chen nhau làm sai CTR-01/CTR-02.
+            e.Property<uint>("Version").IsRowVersion();
 
             // Contract -> Customer (N-1). Không cho xóa Customer đang có hợp đồng.
             e.HasOne(x => x.Customer)
