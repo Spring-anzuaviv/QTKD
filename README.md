@@ -51,13 +51,13 @@ dotnet ef database update --project src/QTKD.Api
 
 Lệnh này tạo các bảng trong schema `public` của Supabase và dữ liệu mẫu:
 
-| Bảng | Dữ liệu mẫu |
-|------|-------------|
-| customers | Công ty Minh Phát (Id 1), Công ty An Khang (Id 2) |
-| contracts | HD-2026-018 – khách Minh Phát – trạng thái `Draft` |
-| price_lists | Bảng giá 2026 |
-| price_items | SVC-HOSTING 1.500.000; SVC-SUPPORT 500.000 |
-| approval_instances, contract_histories | (tuần 06) rỗng ban đầu |
+| Bảng                                   | Dữ liệu mẫu                                        |
+| -------------------------------------- | -------------------------------------------------- |
+| customers                              | Công ty Minh Phát (Id 1), Công ty An Khang (Id 2)  |
+| contracts                              | HD-2026-018 – khách Minh Phát – trạng thái `Draft` |
+| price_lists                            | Bảng giá 2026                                      |
+| price_items                            | SVC-HOSTING 1.500.000; SVC-SUPPORT 500.000         |
+| approval_instances, contract_histories | (tuần 06) rỗng ban đầu                             |
 
 Không dùng được `dotnet ef`? Mở Supabase → **SQL Editor**, dán và chạy lần lượt `docs/InitialCreate.sql` rồi `docs/Week06_SubmitContract.sql` (script tuần 06 chỉ chứa phần thay đổi từ InitialCreate).
 
@@ -73,10 +73,10 @@ Swagger UI: http://localhost:5113/swagger — request mẫu: `src/QTKD.Api/QTKD.
 
 ## 4. Thử 2 endpoint
 
-| Method | Endpoint | Thành công | Lỗi |
-|--------|----------|-----------|-----|
-| GET | /api/customers | 200 – danh sách customer | |
-| GET | /api/contracts/{id} | 200 – chi tiết contract | 404 (ProblemDetails) |
+| Method | Endpoint            | Thành công               | Lỗi                  |
+| ------ | ------------------- | ------------------------ | -------------------- |
+| GET    | /api/customers      | 200 – danh sách customer |                      |
+| GET    | /api/contracts/{id} | 200 – chi tiết contract  | 404 (ProblemDetails) |
 
 ```powershell
 curl http://localhost:5113/api/customers
@@ -86,8 +86,15 @@ curl http://localhost:5113/api/contracts/1
 Kết quả mong đợi của `/api/contracts/1`:
 
 ```json
-{ "id": 1, "contractNo": "HD-2026-018", "customerId": 1, "customerName": "Công ty Minh Phát",
-  "startDate": "2026-01-01", "endDate": "2026-12-31", "status": "Draft" }
+{
+  "id": 1,
+  "contractNo": "HD-2026-018",
+  "customerId": 1,
+  "customerName": "Công ty Minh Phát",
+  "startDate": "2026-01-01",
+  "endDate": "2026-12-31",
+  "status": "Draft"
+}
 ```
 
 Đối chiếu với database (chạy trong Supabase → SQL Editor):
@@ -109,14 +116,14 @@ Tuần 06 đã bổ sung trường (Phone, Email, Name, Region, ServiceCode, Cre
 
 ## Lỗi thường gặp
 
-| Lỗi | Cách xử lý |
-|-----|-----------|
-| `Connection string 'QtkdDb' not found` | Chưa có file `.env` ở thư mục gốc (hoặc thiếu dòng `ConnectionStrings__QtkdDb`) |
-| `password authentication failed` / `Tenant or user not found` | Sai mật khẩu, hoặc Username thiếu hậu tố `.<project-ref>` |
-| `Failed to connect` / timeout | Sai Host/Port; dùng Session pooler cổng 5432; kiểm tra project Supabase không bị pause |
-| `SSL`/certificate error | Thêm `SSL Mode=Require;Trust Server Certificate=true` vào chuỗi kết nối |
-| `prepared statement ... already exists` | Đang dùng cổng 6543 (transaction pooler) — đổi sang 5432 |
-| `dotnet-ef` không nhận | Chạy `dotnet tool restore` ở thư mục gốc repo |
+| Lỗi                                                           | Cách xử lý                                                                             |
+| ------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| `Connection string 'QtkdDb' not found`                        | Chưa có file `.env` ở thư mục gốc (hoặc thiếu dòng `ConnectionStrings__QtkdDb`)        |
+| `password authentication failed` / `Tenant or user not found` | Sai mật khẩu, hoặc Username thiếu hậu tố `.<project-ref>`                              |
+| `Failed to connect` / timeout                                 | Sai Host/Port; dùng Session pooler cổng 5432; kiểm tra project Supabase không bị pause |
+| `SSL`/certificate error                                       | Thêm `SSL Mode=Require;Trust Server Certificate=true` vào chuỗi kết nối                |
+| `prepared statement ... already exists`                       | Đang dùng cổng 6543 (transaction pooler) — đổi sang 5432                               |
+| `dotnet-ef` không nhận                                        | Chạy `dotnet tool restore` ở thư mục gốc repo                                          |
 
 ## 5. Tuần 06 – Chức năng & US03
 
@@ -140,4 +147,4 @@ Test dùng PostgreSQL tạm trong Docker, không đụng database Supabase. Khô
 
 Demo cuối: clone → cấu hình `.env` (mục 1) → migration (mục 2) → chạy API (mục 3) → `dotnet test`.
 
-Kết quả TC01–TC08, lỗi đã sửa và lỗi còn tồn tại: `docs/Week07-test-report.md`.
+Kết quả TC01–TC08, lỗi đã sửa và lỗi còn tồn tại: `docs/Week07-Test-Report.docx`.

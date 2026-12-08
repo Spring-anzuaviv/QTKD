@@ -56,6 +56,8 @@ Thứ tự kiểm tra: 404 → 401 (thiếu user) → 403 (không phải ngườ
 
 Bổ sung tuần 07 (trả 400): `PUT /api/contracts/{id}` có trường lạ như `status`; `X-User-Id` hoặc `Idempotency-Key` quá 100 ký tự; `unitPrice` quá 2 chữ số thập phân hoặc quá 16 chữ số phần nguyên.
 
+`PUT` và `submit` chạy song song trên cùng hợp đồng: bên lưu sau nhận 409 `CONTRACT_MODIFIED`. `POST /api/contracts` có trường lạ cũng trả 400.
+
 ## Điều kiện gửi, trạng thái trước/sau, trường hợp từ chối
 - Trước: `Draft`. Sau: `PendingApproval` + 1 `approval_instances` + 1 dòng `contract_histories` (Action=Submit), tất cả trong một `SaveChanges` (một transaction).
 - Từ chối (hợp đồng không đổi, không tạo approval): không đăng nhập 401; không phải người tạo 403; sai trạng thái 409; thiếu CTR-02/xác nhận/comment 400.
