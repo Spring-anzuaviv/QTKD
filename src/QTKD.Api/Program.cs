@@ -1,4 +1,4 @@
-﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 using QTKD.Api.Data;
 using QTKD.Api.Services;
 
@@ -7,7 +7,9 @@ DotNetEnv.Env.TraversePath().Load();
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddControllers();
+// Enum trả về dạng chữ ("Draft") thay vì số (0), khớp với cách lưu trong DB và tài liệu API.
+builder.Services.AddControllers()
+    .AddJsonOptions(o => o.JsonSerializerOptions.Converters.Add(new System.Text.Json.Serialization.JsonStringEnumConverter()));
 builder.Services.AddOpenApi();
 builder.Services.AddProblemDetails();
 
@@ -20,6 +22,8 @@ builder.Services.AddDbContext<QtkdDbContext>(options => options.UseNpgsql(connec
 
 builder.Services.AddScoped<ICustomerService, CustomerService>();
 builder.Services.AddScoped<IContractService, ContractService>();
+builder.Services.AddScoped<IPricingService, PricingService>();
+builder.Services.AddSingleton(TimeProvider.System);
 
 var app = builder.Build();
 
